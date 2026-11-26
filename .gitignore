@@ -1,0 +1,18 @@
+# Secrets and local configuration — never commit these.
+# (.env.example with placeholder values IS committed; the "!" re-includes it.)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.claude/settings.local.json
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
