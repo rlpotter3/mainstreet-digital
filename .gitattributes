@@ -1,0 +1,18 @@
+# Normalize line endings so the repo looks the same on Windows, macOS and Linux.
+# "text=auto": Git detects which files are text; "eol=lf": text files use LF
+# (Unix-style) line endings in the working copy, overriding core.autocrlf.
+* text=auto eol=lf
+
+# Windows-only scripts need CRLF line endings to run correctly.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files: never convert line endings or try to diff/merge as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
