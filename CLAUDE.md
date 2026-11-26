@@ -4,7 +4,10 @@ Guidance for Claude Code when working in this repository.
 
 ## Project
 
-**mainstreet-digital** is an open-source AI agent platform, licensed under Apache 2.0 (see `LICENSE`).
+**mainstreet-digital** is an open-source application that will be built using Claude, licensed under
+Apache 2.0 (see `LICENSE`). It is not the platform: the platform is built in the separate
+[agentforge](https://github.com/rlpotter3/agentforge) repository, so platform code belongs there.
+
 The project is at an early stage: no tech stack or build tooling has been chosen yet. When those
 decisions are made, record them as ADRs (see below) and add the build/test commands to this file.
 

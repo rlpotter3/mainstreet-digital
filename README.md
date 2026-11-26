@@ -2,13 +2,15 @@
 
 **Status: Day 1 of 30**
 
-mainstreet-digital is an open-source platform for building and running AI agents. It is being
+mainstreet-digital is an open-source application that will be built using Claude. It is being
 built in the open over 30 days, in small, tested steps, with the key design decisions recorded
 along the way.
 
+The platform is developed separately, in
+[agentforge](https://github.com/rlpotter3/agentforge). This repository holds the application.
+
 ## Goals
 
-- Provide a foundation for creating AI agents that can use tools and carry out multi-step tasks.
 - Keep the codebase small, readable and well tested, so it is easy to learn from and contribute to.
 - Document the reasoning behind the architecture, not just the code.
 
